@@ -9,3 +9,5 @@ transformers
 datasets
 accelerate
 streamlit
+tabulate
+pytest
