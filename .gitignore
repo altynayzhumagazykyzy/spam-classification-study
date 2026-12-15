@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# project
+data/
+*.pt
+*.bin
+*.safetensors
+checkpoints/
+.venv/
+
